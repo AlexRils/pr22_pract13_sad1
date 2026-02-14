@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "pr22_pract13_sad1_Bodroff/1.0.0": {
+        "runtime": {
+          "pr22_pract13_sad1_Bodroff.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "pr22_pract13_sad1_Bodroff/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
